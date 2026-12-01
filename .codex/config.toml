@@ -1,0 +1,8 @@
+model = "gpt-6.2-astra"
+model_reasoning_effort = "xhigh"
+[tui]
+screen_reader_detection_done = true
+fullscreen_transcript = false
+
+[tui.model_availability_nux]
+"gpt-6.1-sol" = 4
