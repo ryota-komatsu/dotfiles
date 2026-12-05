@@ -28,6 +28,11 @@
     "anthropic-skills:google-workspace": "off"
   },
   "permissions": {
-    "defaultMode": "auto"
+    "defaultMode": "auto",
+    "deny": [
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)"
+    ]
   }
 }
