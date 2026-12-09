@@ -94,7 +94,11 @@
     },
     "python.analysis.typeCheckingMode": "standard",
     "redhat.telemetry.enabled": true,
+    "remote.autoForwardPorts": true,
     "remote.autoForwardPortsSource": "hybrid",
+    "remote.otherPortsAttributes": {
+        "onAutoForward": "openBrowser"
+    },
     "ruff.lineLength": 120,
     "scm.countBadge": "off",
     "security.workspace.trust.untrustedFiles": "open",
