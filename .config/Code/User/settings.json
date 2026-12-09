@@ -107,6 +107,7 @@
     "terminal.integrated.mouseWheelScrollSensitivity": 3,
     "terminal.integrated.suggest.enabled": false,
     "update.showReleaseNotes": false,
+    "workbench.browser.enableRemoteProxy": true,
     "workbench.colorTheme": "Dark Modern",
     "workbench.editorAssociations": {
         "*.ipynb": "jupyter-notebook",
